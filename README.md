@@ -1,6 +1,6 @@
-# AI/ML Internship – Task 2
+# AI/ML Internship – Task 2🚢
 
-## Exploratory Data Analysis (EDA) on Titanic Dataset
+## Exploratory Data Analysis (EDA) on Titanic Dataset🚀
 
 ### Project Overview
 This project performs Exploratory Data Analysis on the Titanic dataset using Python.
