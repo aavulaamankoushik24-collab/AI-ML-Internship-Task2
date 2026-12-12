@@ -36,4 +36,4 @@ This project performs Exploratory Data Analysis on the Titanic dataset using Pyt
 The project demonstrates how Python libraries can be used to explore datasets, identify patterns, visualize relationships, and generate meaningful insights.
 
 ### Author
-AI/ML Internship – Task 2
+AMAN KOUSHIK_A🧑🏻‍💻
